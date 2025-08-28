@@ -1,0 +1,244 @@
+{
+  "heading": "Gender Nouns",
+  "topics": [
+    {
+      "heading": "Gender Nouns",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "“Microphone” is a masculine gender noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "“Nephew” is a masculine gender noun of _______.",
+    "options": [
+      { "text": "Nice" },
+      { "text": "Niece" },
+      { "text": "He-Niece" },
+      { "text": "None of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "“Cock” is a feminine gender noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "“Dress” is a masculine gender noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "“Spoon” is a _______ gender noun.",
+    "options": [
+      { "text": "Feminine" },
+      { "text": "Masculine" },
+      { "text": "Neuter" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "What is the masculine gender of the noun “Bride”?",
+    "options": [
+      { "text": "He-Bride" },
+      { "text": "Groom" },
+      { "text": "Mairrage" },
+      { "text": "None of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "“Table, Umbrella, Cap” are neuter gender nouns.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Identify the correct pair:",
+    "options": [
+      { "text": "Bull - Masculine" },
+      { "text": "Goose - Masculine" },
+      { "text": "Gander - Feminine" },
+      { "text": "Hospital - Feminine" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the masculine gender of the noun “Goddess”?",
+    "options": [
+      { "text": "Diety" },
+      { "text": "God" },
+      { "text": "Male God" },
+      { "text": "Avatar" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "“Emperor” is a _______ gender noun.",
+    "options": [
+      { "text": "Feminine" },
+      { "text": "Masculine" },
+      { "text": "Neuter" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "“Rocket” and “Empress” are neuter gender nouns.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "“Tiger, Poet, Horse” are part of _______ gender nouns.",
+    "options": [
+      { "text": "Feminine" },
+      { "text": "Neuter" },
+      { "text": "Masculine" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "“Window” is a _______ gender noun.",
+    "options": [
+      { "text": "Masculine" },
+      { "text": "Feminine" },
+      { "text": "Neuter" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the correct pair:",
+    "options": [
+      { "text": "Niece - Masculine" },
+      { "text": "Poetess - Feminine" },
+      { "text": "Goose - Neuter" },
+      { "text": "Both a and b" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Neuter gender refers to words which are masculine but not feminine.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "In the sentence, \"The boy kicked the ball into the net,\" identify the masculine gender noun.",
+    "options": [
+      { "text": "boy" },
+      { "text": "ball" },
+      { "text": "net" },
+      { "text": "kicked" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "What is the masculine gender of the noun “Peahen”?",
+    "options": [
+      { "text": "Hen" },
+      { "text": "Cock" },
+      { "text": "Peacock" },
+      { "text": "Goose" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "In the phrase \"the beautiful princess,\" the word \"beautiful\" is a feminine gender noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Identify the neuter gender noun in the following sentence: \"The computer on the table is new.\"",
+    "options": [
+      { "text": "the" },
+      { "text": "table" },
+      { "text": "is" },
+      { "text": "new" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "The word \"chair\" is a feminine gender noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word “nibbling” mean?",
+    "options": [
+      { "text": "Taking big bites quickly" },
+      { "text": "Taking small, gentle bites of food" },
+      { "text": "Drinking water fast" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word “snuggled” mean?",
+    "options": [
+      { "text": "To settle comfortably in a warm and cosy place" },
+      { "text": "To run around outside" },
+      { "text": "To eat something quickly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "What does the word “intrigued” mean?",
+    "options": [
+      { "text": "To be curious or very interested in something" },
+      { "text": "To be tired and sleepy" },
+      { "text": "To be scared of the dark" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
